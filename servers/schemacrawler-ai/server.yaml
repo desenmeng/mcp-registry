@@ -22,7 +22,7 @@ about:
 source:
   project: "https://github.com/schemacrawler/SchemaCrawler-AI"
   branch: docker-mcp-registry
-  commit: 97ce594c9498d8cb6af364734db30cbefcaba54d
+  commit: 653cd32212193e0ea1083712f3aaf89546abaffc
 run:
   volumes:
     - "{{schemacrawler-ai.volume.host_share}}:/share"
